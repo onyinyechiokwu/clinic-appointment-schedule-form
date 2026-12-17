@@ -46,4 +46,4 @@ Workflow is triggered
 ## Author
 
 **Onyinyechi Mary Okwu** — AI Automation Specialist
-🌐 https://onyinyechiokwu22-ship-it.github.io · 💼 [LinkedIn](https://www.linkedin.com/in/onyinyechi-okwu-208849268)
+🌐 https://onyinyechiokwu.github.io · 💼 [LinkedIn](https://www.linkedin.com/in/onyinyechi-okwu-208849268)
